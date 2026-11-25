@@ -123,7 +123,7 @@
     <string name="importing_account">%1$s hesabı içe aktarılıyor</string>
     <string name="account_already_imported">Hesap zaten içe aktarılmış</string>
     <string name="import_state_import_account">Hesap içe aktarılıyor</string>
-    <string name="import_state_import_tables">Tablolar içe aktarılıyor. Tamamlanması bir kaç dakika alabilir.</string>
+    <string name="import_state_import_tables">Tablolar içe aktarılıyor. Tamamlanması birkaç dakika alabilir.</string>
     <string name="not_yet_synchronized">Henüz eşitlenmemiş</string>
 
     <string name="validation_number_not_parsable">Değer bir sayı değil gibi görünüyor</string>
