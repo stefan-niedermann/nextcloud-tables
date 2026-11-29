@@ -27,6 +27,7 @@
     <string name="simple_suffix">Pripona</string>
     <string name="add_table">Dodaj razpredelnico</string>
     <string name="add_row">Dodaj vrstico</string>
+    <string name="duplicate_row">Podvoji vrstico</string>
     <string name="edit_row">Uredi vrstico</string>
     <string name="manage_columns">Upravljanje s stolpci</string>
     <string name="edit_column">Uredi stolpec</string>
