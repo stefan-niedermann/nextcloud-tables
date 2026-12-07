@@ -69,7 +69,7 @@
     <string name="about_translate_title">Übersetzen</string>
     <string name="about_translate">Treten Sie dem Nextcloud-Team bei Transifex bei und helfen Sie uns, diese App zu übersetzen: %1$s</string>
     <string name="about_app_license_title">App-Lizenz</string>
-    <string name="about_app_license">Diese Anwendung ist unter der GNU GENERAL PUBLIC LICENSE v3 + lizenziert.</string>
+    <string name="about_app_license">Diese Anwendung ist unter der GNU GENERAL PUBLIC LICENSE v3+ lizenziert.</string>
     <string name="about_app_license_button">Lizenz anzeigen</string>
     <string name="about_icons_disclaimer_title">Symbole</string>
     <string name="about_icons_disclaimer_app_icon">Für das ursprüngliche Symbol siehe %1$s.</string>
