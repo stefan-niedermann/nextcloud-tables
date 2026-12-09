@@ -18,6 +18,7 @@
     <string name="simple_mandatory">Obbligatorio</string>
     <string name="simple_description">Descrizione</string>
     <string name="simple_type">Tipo</string>
+    <string name="simple_subtype">Sottoinsieme</string>
     <string name="simple_default_value">Valore predefinito</string>
     <string name="simple_max_length">Lunghezza massima</string>
     <string name="simple_min_value">Min</string>
@@ -33,7 +34,7 @@
     <string name="edit_row">Modifica riga</string>
     <string name="manage_columns">Gestisci colonne</string>
     <string name="edit_column">Modifica colonna</string>
-    <string name="delete_column">Elimina colonna</string>
+    <string name="delete_column">Elimina la colonna</string>
     <string name="preferences">Preferenze</string>
     <string name="import_account">Importa account</string>
     <string name="choose_account">Scegli account</string>
@@ -150,6 +151,7 @@
     <string name="simple_disabled">disabilitato</string>
     <string name="manage_columns_subtitle">Trascina e rilascia per riordinare</string>
     <string name="text_allowed_pattern">Impossibile recuperare le colonne della tabella</string>
+    <string name="use_now_as_default">Imposta come valore predefinito</string>
     <string name="add_option">Aggiungi opzione</string>
     <string name="delete_option">Elimina opzione</string>
     <string name="experimental_feature_column_reordering">Il riordino delle colonne è una funzionalità sperimentale che potrebbe avere effetti collaterali indesiderati anche su altre configurazioni delle colonne di questa tabella.</string>
@@ -163,6 +165,9 @@
     <string name="usergroup_groups">Gruppi</string>
     <string name="usergroup_teams">Team</string>
     <string name="select_multiple_items">Seleziona più elementi</string>
+    <string name="show_user_status">Mostra stato utente</string>
     <string name="remove_table_from_favorites">Rimuovi dai preferiti</string>
     <string name="add_table_to_favorites">Aggiungi ai preferiti</string>
-    </resources>
+    <string name="unarchive_table">Annulla archiviazione</string>
+    <string name="archive_table">Archivia</string>
+</resources>

@@ -171,7 +171,7 @@
     <string name="allowed_types">Zulässige Typen</string>
     <string name="simple_url">URL</string>
     <string name="clear_default">Standard löschen</string>
-    <string name="usergroup_users">Personen</string>
+    <string name="usergroup_users">Benutzer</string>
     <string name="usergroup_groups">Gruppen</string>
     <string name="usergroup_teams">Teams</string>
     <string name="select_multiple_items">Mehrere Elemente auswählen</string>
