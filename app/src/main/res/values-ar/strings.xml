@@ -169,6 +169,7 @@
     <string name="simple_loading">التحميل جارٍ ...</string>
     <string name="allowed_types">الأنواع المتاحة</string>
     <string name="simple_url">عنوان URL</string>
+    <string name="clear_default">مسح الافتراضي</string>
     <string name="usergroup_users">المستخدمين</string>
     <string name="usergroup_groups">المجموعات</string>
     <string name="usergroup_teams">الفرق</string>

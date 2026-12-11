@@ -103,8 +103,8 @@
     <string name="error_dialog_version_not_parsable">Ezin izan dugu zerbitzariko Taulen aplikazioaren bertsioa zehaztu. Ziurtatu instalatuta eta gaituta dagoela.</string>
     <string name="error_dialog_account_might_not_be_authorized">Baliteke Nextcloud aplikazioaren kontua baimenduta ez egotea.</string>
     <string name="error_dialog_user_not_found_in_database">Egungo erabiltzailea ez dator bat gure datu-basean daukagun erabiltzailearekin. Zure Nextcloud instantzian LDAP erabiltzen ari bazara, baliteke zure Nextcloud aplikazioak erabiltzaile-ID zahar bat biltegiratu izana.</string>
-    <string name="error_dialog_capabilities_not_parsable">Ezin izan ditugu zure zerbitzariko gaitasunak eskuratu. Ziurtatu zure zerbitzaria badabilela eta beste bezero aplikazioak Nexcloud atzitzeko gai direla.</string>
-    <string name="error_dialog_attachment_upload_failed">Eranskin bat ezin izan da igo. Parteka ezazu beste bide batetik eta emaiguzu akats honen berri, mesedez.</string>
+    <string name="error_dialog_capabilities_not_parsable">Ezin izan ditugu zure zerbitzariko gaitasunak eskuratu. Ziurtatu zure zerbitzaria badabilela eta beste bezero aplikazioak Nextcloud atzitzeko gai direla.</string>
+    <string name="error_dialog_attachment_upload_failed">Eranskin bat ezin izan da igo. Parteka ezazu beste bide batetik eta emaguzu akats honen berri, mesedez.</string>
     <string name="error_dialog_certificate">Badirudi zerbait gaizki dagoela zerbitzariaren ziurtagirian. Informazio gehiagorako, egiaztatu Nextcloud aplikazioko kontu guztiak.</string>
     <string name="error_dialog_tip_disable_battery_optimizations">Mesedez, desgaitu bateriaren optimizazio guztiak Nextcloud eta Tables aplikaziorako.</string>
     <string name="error_dialog_unknown_error">Badirudi ezin dela zure Nextcloud instantzia atzitu. Mesedez, egiaztatu zure internet konexioa eta zure instantziara nabigatzailearen bidez konektatu ahal zarela.</string>
@@ -123,7 +123,7 @@
     <string name="importing_account">%1$s kontua inportatzen</string>
     <string name="account_already_imported">Kontua dagoeneko inportatuta dago</string>
     <string name="import_state_import_account">Kontua inportatzen</string>
-    <string name="import_state_import_tables">Taulak inportatzea. Hainbat minutu iraun ditzake.</string>
+    <string name="import_state_import_tables">Taulak inportatzen. Hainbat minutu iraun ditzake.</string>
     <string name="not_yet_synchronized">Oraindik sinkronizatu gabe</string>
 
     <string name="validation_number_not_parsable">Badirudi balioa ez dela zenbaki bat</string>
@@ -156,15 +156,26 @@
     <string name="add_option">Gehitu aukera</string>
     <string name="delete_option">Ezabatu aukera</string>
     <string name="experimental_feature_column_reordering">Zutabeak ordenatzea ezaugarri esperimentala da eta ustekabeko efektuak izan ditzake taula honetako beste zutabeen konfigurazioan ere.</string>
+    <string name="experimental_feature_column_manage">Zutabeak editatzea ezaugarri esperimentala da, eta datuak galtzea eragin dezaketen ustekabeko efektuak izan ditzake.</string>
+    <string name="column_type_is_required">Zutabe mota beharrezkoa da</string>
     <string name="unsupported_column_type">%1$smotako zutabeak editatzea ez da onartzen oraindik. </string>
     <string name="unsaved_changes">Gorde gabeko aldaketak</string>
+    <string name="unsaved_changes_details">Gorde gabeko aldaketak detektatu dira. Baztertu edo gorde nahi dituzu?</string>
     <string name="simple_discard">Baztertu</string>
+    <string name="search_hint">Itsatsi esteka edo idatzi bilatzeko</string>
+    <string name="usergroup_hint">Idatzi bilatzeko </string>
+
+    <!-- TRANSLATORS Format a link with a title to be displayed readonly, for example: "Nextcloud (https://example.com)" -->
+    <string name="format_text_link">%1$s (%2$s)</string>
     <string name="simple_loading">Kargatzen…</string>
     <string name="allowed_types">Baimendutako motak</string>
     <string name="simple_url">URLa</string>
+    <string name="clear_default">Garbitu lehenetsia</string>
     <string name="usergroup_users">Erabiltzaileak</string>
     <string name="usergroup_groups">Taldeak</string>
     <string name="usergroup_teams">Lantaldeak</string>
+    <string name="select_multiple_items">Hautatu hainbat elementu</string>
+    <string name="show_user_status">Erakutsi erabiltzailearen egoera</string>
     <string name="remove_table_from_favorites">Kendu gogokoetatik</string>
     <string name="add_table_to_favorites">Gehitu gogokoetara</string>
     <string name="unarchive_table">Desartxibatu taula</string>
