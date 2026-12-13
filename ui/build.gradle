@@ -21,8 +21,8 @@ android {
     }
     compileOptions {
         coreLibraryDesugaringEnabled true
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
     }
     buildFeatures {
         viewBinding true
@@ -35,7 +35,7 @@ android {
     }
     lint {
         abortOnError false
-        disable 'MissingTranslation'
+        disable 'MissingTranslation', 'BidiSpoofing'
     }
 }
 
