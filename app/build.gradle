@@ -1,5 +1,5 @@
 plugins {
-    id 'com.android.application'
+    alias(libs.plugins.android.application)
 }
 
 android {
@@ -79,8 +79,8 @@ android {
 }
 
 dependencies {
-    implementation 'androidx.emoji2:emoji2-emojipicker:1.6.0'
-    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:$version_desugar"
+    implementation libs.androidx.emoji2.emojipicker
+    coreLibraryDesugaring libs.desugar.jdk.libs
 
     implementation project(path: ':ui')
     implementation project(path: ':shared')
@@ -89,39 +89,40 @@ dependencies {
     implementation project(path: ':repository')
 
     // Nextcloud SSO
-    implementation "com.github.nextcloud.android-common:ui:$version_nextcloud_common"
-    implementation "com.github.stefan-niedermann.android-commons:reactive-livedata:$version_android_commons"
-    implementation "com.github.stefan-niedermann.android-commons:util:$version_android_commons"
-    implementation "com.github.stefan-niedermann.nextcloud-commons:sso-glide:$version_nextcloud_commons"
-    implementation "com.github.stefan-niedermann.nextcloud-commons:exception:$version_nextcloud_commons"
-    implementation("com.github.stefan-niedermann.nextcloud-commons:markdown:$version_nextcloud_commons") {
+    implementation libs.nextcloud.common.ui
+    implementation libs.android.commons.reactive.livedata
+    implementation libs.android.commons.util
+    implementation libs.nextcloud.commons.sso.glide
+    implementation libs.nextcloud.commons.exception
+    implementation(libs.nextcloud.commons.markdown) {
         exclude group: 'org.jetbrains', module: 'annotations-java5'
     }
 
     // Glide
-    implementation "com.github.bumptech.glide:glide:$version_glide"
-    annotationProcessor "com.github.bumptech.glide:compiler:$version_glide"
+    implementation libs.glide
+    annotationProcessor libs.glide.compiler
 
     // TableView
-    implementation 'com.github.evrencoskun:TableView:v0.8.9.4'
+    implementation libs.tableview
 
-    implementation 'androidx.appcompat:appcompat:1.7.1'
-    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
-    implementation 'androidx.core:core-splashscreen:1.2.0'
-    implementation "androidx.emoji2:emoji2:$version_emoji"
-    implementation "androidx.emoji2:emoji2-views:$version_emoji"
-    implementation 'androidx.preference:preference:1.2.1'
-    implementation 'androidx.recyclerview:recyclerview:1.4.0'
-    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
-    implementation 'androidx.work:work-runtime:2.11.2'
-    implementation 'com.google.android.material:material:1.14.0'
+    implementation libs.androidx.appcompat
+    implementation libs.androidx.constraintlayout
+    implementation libs.androidx.core.splashscreen
+    implementation libs.androidx.emoji2
+    implementation libs.androidx.emoji2.views
+    implementation libs.androidx.preference
+    implementation libs.androidx.recyclerview
+    implementation libs.androidx.swiperefreshlayout
+    implementation libs.androidx.work.runtime
+    implementation libs.guava
+    implementation libs.google.material
 
     // Testing
-    testImplementation 'androidx.test:core:1.7.0'
-    testImplementation 'androidx.arch.core:core-testing:2.2.0'
-    testImplementation 'junit:junit:4.13.2'
-    testImplementation 'org.mockito:mockito-core:5.23.0'
-    testImplementation 'org.robolectric:robolectric:4.16.1'
+    testImplementation libs.androidx.test.core
+    testImplementation libs.androidx.arch.core.testing
+    testImplementation libs.junit
+    testImplementation libs.mockito.core
+    testImplementation libs.robolectric
 
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 }

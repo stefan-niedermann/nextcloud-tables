@@ -27,22 +27,18 @@ public class OcsVersionMapperTest {
 
         final var dto = mapper.toDto(entity);
 
-        assertEquals(1, dto.major);
-        assertEquals(2, dto.minor);
-        assertEquals(3, dto.macro);
-        assertEquals("1.2.3-foo", dto.string);
-        assertNull(dto.edition);
-        assertFalse(dto.extendedSupport);
+        assertEquals(1, dto.major());
+        assertEquals(2, dto.minor());
+        assertEquals(3, dto.macro());
+        assertEquals("1.2.3-foo", dto.string());
+        assertNull(dto.edition());
+        assertFalse(dto.extendedSupport());
     }
 
     @Test
     public void toEntity() {
 
-        final var dto = new OcsCapabilitiesResponse.OcsVersion();
-        dto.major = 1;
-        dto.minor = 2;
-        dto.macro = 3;
-        dto.string = "1.2.3-foo";
+        final var dto = new OcsCapabilitiesResponse.OcsVersion(1, 2, 3, "1.2.3-foo", null, false);
 
         final var entity = mapper.toEntity(dto);
 

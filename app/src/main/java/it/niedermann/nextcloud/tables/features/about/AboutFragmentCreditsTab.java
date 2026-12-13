@@ -122,7 +122,7 @@ public class AboutFragmentCreditsTab extends Fragment {
         }
     }
 
-    @BindingAdapter({"app:serverVersions"})
+    @BindingAdapter({"serverVersions"})
     public static void setServerVersions(@NonNull RecyclerView view, @Nullable Collection<Pair<String, TablesVersion>> data) {
         if (view.getAdapter() instanceof ServerVersionsAdapter adapter) {
             adapter.setData(data);
@@ -131,7 +131,7 @@ public class AboutFragmentCreditsTab extends Fragment {
         }
     }
 
-    @BindingAdapter({"app:appVersion"})
+    @BindingAdapter({"appVersion"})
     public static void setAppVersion(@NonNull TextView view, @Nullable String appVersion) {
         view.setText(Optional.ofNullable(appVersion).map(v -> view.getContext().getString(R.string.about_version, v)).orElse(null));
     }
