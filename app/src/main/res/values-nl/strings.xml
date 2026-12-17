@@ -175,7 +175,7 @@
     <string name="usergroup_groups">Groepen</string>
     <string name="usergroup_teams">Teams</string>
     <string name="select_multiple_items">Meerdere items selecteren</string>
-    <string name="show_user_status">Gebruikersstatus tonen</string>
+    <string name="show_user_status">Gebruikersstatus weergeven</string>
     <string name="remove_table_from_favorites">Uit favorieten verwijderen</string>
     <string name="add_table_to_favorites">Toevoegen aan favorieten</string>
     <string name="unarchive_table">Tabel uit archief halen</string>
