@@ -70,7 +70,7 @@
     <string name="about_translate">Word lid van het Nextcloud-team op Transifex en help ons deze app te vertalen: %1$s</string>
     <string name="about_app_license_title">Licentie van de app</string>
     <string name="about_app_license">Deze applicatie valt onder de GNU GENERAL PUBLIC LICENSE v3+.</string>
-    <string name="about_app_license_button">Licentie weergeven</string>
+    <string name="about_app_license_button">Licentie bekijken</string>
     <string name="about_icons_disclaimer_title">Pictogrammen</string>
     <string name="about_icons_disclaimer_app_icon">Zie %1$s voor het originele pictogram.</string>
     <string name="about_icons_disclaimer_mdi_icons">Alle andere pictogrammen in deze app zijn %1$s gemaakt door Google Inc. en vallen onder de Apache 2.0-licentie.</string>
@@ -84,7 +84,7 @@
     <string name="error_dialog_tip_token_mismatch_retry">Probeer de app te sluiten en opnieuw te starten. Er was misschien een onjuiste verbinding met de Nextcloud-app.</string>
     <string name="error_dialog_tip_clear_storage_might_help">Als het probleem zich blijft voordoen, probeer dan de opslag van beide apps te wissen: Nextcloud en Nextcloud Tables om dit probleem op te lossen.</string>
     <string name="error_dialog_tip_database_upgrade_failed">Het upgraden van de database is mislukt. Meld het probleem en wis de opslag om de app weer normaal te kunnen gebruiken.</string>
-    <string name="error_dialog_tip_clear_storage">Je kunt de opslag wissen door App-info te openen en Opslag → Opslag wissen te kiezen.</string>
+    <string name="error_dialog_tip_clear_storage">Je kunt de opslag wissen door App-info te openen en Opslag → Opslag wissen te selecteren.</string>
     <string name="error_dialog_tip_offline_no_internet">Het lijkt erop dat je een synchronisatie probeerde te starten zonder internetverbinding.</string>
     <string name="error_dialog_tip_offline_connection_refused">Verbinding werd geweigerd, controleer of je server bereikbaar is via de webbrowser.</string>
     <string name="error_dialog_tip_offline_connection_timeout">Time-out bij verbinding, controleer of je verbonden bent met internet. Dit kan ook gebeuren als je server bezet is.</string>
