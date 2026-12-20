@@ -103,7 +103,7 @@
     <string name="error_dialog_version_not_parsable">Vi kunde inte fastställa versionen av Tables-appen på servern. Kontrollera att den är installerad och aktiverad.</string>
     <string name="error_dialog_account_might_not_be_authorized">Ditt Nextcloud-konto är eventuellt inte längre auktoriserat. </string>
     <string name="error_dialog_user_not_found_in_database">Den nuvarande användaren matchar inte användaren vi har i vår databas. Om ni använder LDAP i er Nextcloud-instans kan din Nextcloud-app ha lagrat ett gammalt användar-ID.</string>
-    <string name="error_dialog_capabilities_not_parsable">Vi kunde inte hämta er servers förmågor. Säkerställ att er server fungerar som den ska och att klient-appar kan komma åt Nextcloud.</string>
+    <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta serverns funktioner. Kontrollera att servern fungerar som den ska och försök igen.</string>
     <string name="error_dialog_attachment_upload_failed">En bifogad fil kunde inte laddas upp. Försök dela den på ett annat sätt och berätta för oss om det här felet.</string>
     <string name="error_dialog_certificate">Något är fel med certifikatet på servern. Kontrollera alla konton i Nextcloud-appen för mer information.</string>
     <string name="error_dialog_tip_disable_battery_optimizations">Inaktivera alla batterioptimeringar för Nextcloud och Tables-appen.</string>
