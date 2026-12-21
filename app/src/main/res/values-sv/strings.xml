@@ -9,7 +9,7 @@
     <string name="simple_save">Spara</string>
     <string name="simple_close">Stäng</string>
     <string name="simple_copy">Kopiera</string>
-    <string name="simple_delete">Radera</string>
+    <string name="simple_delete">Ta bort</string>
     <string name="simple_settings">Inställningar</string>
     <string name="simple_about">Om</string>
     <string name="simple_synchronization">Synkronisering</string>
@@ -34,7 +34,7 @@
     <string name="edit_row">Redigera rad</string>
     <string name="manage_columns">Hantera kolumner</string>
     <string name="edit_column">Redigera kolumn</string>
-    <string name="delete_column">Radera kolumn</string>
+    <string name="delete_column">Ta bort kolumn</string>
     <string name="preferences">Inställningar</string>
     <string name="import_account">Importera konto</string>
     <string name="choose_account">Välj konto</string>
@@ -50,9 +50,9 @@
     <string name="hint_error_appeared">Ett fel uppstod</string>
 
     <string name="delete_item">Ta bort %1$s</string>
-    <string name="delete_item_message">Detta kommer att permanent radera %1$s.</string>
+    <string name="delete_item_message">Det här tar permanent bort %1$s.</string>
     <string name="delete_row">Ta bort rad</string>
-    <string name="delete_row_message">Detta kommer att radera den här raden permanent.</string>
+    <string name="delete_row_message">Det här tar permanent bort raden.</string>
 
     <string name="about">Om</string>
     <string name="about_version_title">Version</string>
@@ -83,27 +83,27 @@
     <string name="error_dialog_title">Å nej - Vad händer nu?🙁</string>
     <string name="error_dialog_tip_token_mismatch_retry">Försök att tvångsavsluta appen och starta om den. En felaktig anslutning till Nextcloud-appen kan ha förekommit.</string>
     <string name="error_dialog_tip_clear_storage_might_help">Om problemet kvarstår, försök att rensa lagringen för båda apparna: Nextcloud och Nextcloud Tables.</string>
-    <string name="error_dialog_tip_database_upgrade_failed">Uppgraderingen av databasen misslyckades. Var god anmäl problemet, rensa sedan appens data för att kunna återgå till normal användning.</string>
-    <string name="error_dialog_tip_clear_storage">Du kan rensa diskutrymmet genom att öppna appens info, välj Lagring -> Rensa data</string>
+    <string name="error_dialog_tip_database_upgrade_failed">Databasuppgraderingen misslyckades. Rapportera problemet och rensa appdata för att kunna använda appen igen.</string>
+    <string name="error_dialog_tip_clear_storage">Öppna appinformationen och välj Lagring → Rensa lagring för att rensa appdata.</string>
     <string name="error_dialog_tip_offline_no_internet">Det ser ut som om du försökte starta en synkronisering utan en internetanslutning.</string>
     <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades, kontrollera att din server är nåbar i en webbläsare.</string>
     <string name="error_dialog_tip_offline_connection_timeout">Anslutningen tog för lång tid, kontrollera om du är ansluten till internet. Detta kan också hända när din server är upptagen.</string>
     <string name="error_dialog_tip_sync_only_on_wifi">Om du har aktiverat \"Synkronisera enbart med Wi-Fi\" kan du bara synkronisera när du är ansluten till Wi-Fi.</string>
     <string name="error_dialog_tip_files_force_stop">Något verkar vara fel med din Nextcloud-app. Försök att tvångsavsluta både Nextcloud- och Nextcloud Tables-apparna.</string>
-    <string name="error_dialog_tip_files_delete_storage">Om tvångsavslutning ej hjälper kan du försöka rensa datan på båda appar.</string>
+    <string name="error_dialog_tip_files_delete_storage">Om det inte hjälper att tvångsavsluta apparna kan du försöka rensa lagringen för båda.</string>
     <string name="error_dialog_timeout_instance">Din server svarade inte inom den angivna tiden. Kontrollera att den fungerar normalt.</string>
     <string name="error_dialog_timeout_toggle">Kontrollera din nätverksanslutning. Ibland kan det hjälpa att slå av och på mobildata eller Wi-Fi.</string>
     <string name="error_dialog_check_server">Svaret från din server var inte korrekt. Kontrollera om du kan komma åt Tables-appen via webbgränssnittet.</string>
     <string name="error_dialog_check_server_logs">Det finns problem med din Nextcloud-installation. Ta gärna en titt i serverns loggfiler. </string>
     <string name="error_dialog_check_maintenance">Kontrollera att underhållsläget inte är aktivt på din Nextcloud-installation.</string>
-    <string name="error_dialog_insufficient_storage">Din Nextcloud-installation har slut på diskutrymme. Ta bort några filer för att kunna synkronisera ändringar till ditt moln.</string>
+    <string name="error_dialog_insufficient_storage">Det finns inget ledigt lagringsutrymme kvar på Nextcloud-instansen. Ta bort några filer så att dina lokala ändringar kan synkroniseras med servern.</string>
     <string name="error_dialog_we_need_info">Vi behöver följande teknisk information för att kunna hjälpa dig:</string>
     <string name="error_dialog_redirect">Din server svarade med en HTTP 302-statuskod, vilket antyder att du antingen inte har installerat Tables-appen på din server eller att något är felkonfigurerat. Detta kan orsakas av anpassade överskrivningar i en .htaccess-fil eller av Nextcloud-appar som OID Client.</string>
     <string name="error_dialog_forbidden">Du har otillräckliga behörigheter. Kontrollera tabeller som har delats med dig och som nyligen har ändrats.</string>
     <string name="error_dialog_version_not_parsable">Vi kunde inte fastställa versionen av Tables-appen på servern. Kontrollera att den är installerad och aktiverad.</string>
     <string name="error_dialog_account_might_not_be_authorized">Ditt Nextcloud-konto är eventuellt inte längre auktoriserat. </string>
     <string name="error_dialog_user_not_found_in_database">Den nuvarande användaren matchar inte användaren vi har i vår databas. Om ni använder LDAP i er Nextcloud-instans kan din Nextcloud-app ha lagrat ett gammalt användar-ID.</string>
-    <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta serverns funktioner. Kontrollera att servern fungerar som den ska och försök igen.</string>
+    <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta information om serverns funktioner. Kontrollera att servern fungerar som den ska och att andra klientappar kan ansluta till Nextcloud.</string>
     <string name="error_dialog_attachment_upload_failed">En bifogad fil kunde inte laddas upp. Försök dela den på ett annat sätt och berätta för oss om det här felet.</string>
     <string name="error_dialog_certificate">Något är fel med certifikatet på servern. Kontrollera alla konton i Nextcloud-appen för mer information.</string>
     <string name="error_dialog_tip_disable_battery_optimizations">Inaktivera alla batterioptimeringar för Nextcloud och Tables-appen.</string>
@@ -115,7 +115,7 @@
     <string name="error_action_server_logs">Serverloggar</string>
     <string name="error_action_open_in_browser">Öppna i webbläsare</string>
     <string name="error_action_install">Installera</string>
-    <string name="error_action_report_issue">Rapport</string>
+    <string name="error_action_report_issue">Rapportera</string>
     <string name="error_action_update_files_app">Uppdatera</string>
     <string name="error_action_open_battery_settings">Batteriinställningar</string>
 
@@ -126,17 +126,17 @@
     <string name="import_state_import_tables">Importerar tabeller. Detta kan ta flera minuter.</string>
     <string name="not_yet_synchronized">Inte synkroniserad ännu</string>
 
-    <string name="validation_number_not_parsable">Värdet verkar inte vara en siffra</string>
+    <string name="validation_number_not_parsable">Värdet verkar inte vara ett tal</string>
     <string name="validation_number_range">Värdet måste vara mellan %1$s och %2$s</string>
     <string name="validation_number_min">Värdet måste vara minst %1$s</string>
     <string name="validation_number_max">Värdet får vara högst %1$s</string>
     <string name="validation_mandatory">Detta är ett obligatoriskt fält</string>
-    <string name="validation_time_missing">Tid måste anges för ett DatumTid-fält.</string>
+    <string name="validation_time_missing">Tid måste anges för ett datum- och tidsfält.</string>
 
     <string name="missing_permission_read">Saknar läsbehörighet</string>
     <string name="missing_permission_create">Saknar behörighet att skapa</string>
     <string name="missing_permission_update">Saknar behörighet att uppdatera</string>
-    <string name="missing_permission_delete">Saknar behörighet att radera</string>
+    <string name="missing_permission_delete">Saknar behörighet att ta bort</string>
     <string name="missing_permission_manage">Saknar behörighet att hantera</string>
 
     <string name="order_weight">Sorteringsvikt</string>
@@ -159,9 +159,9 @@
     <string name="experimental_feature_column_manage">Att redigera kolumner är en experimentell funktion som kan ha oavsiktliga bieffekter och leda till dataförlust.</string>
     <string name="column_type_is_required">Kolumntyp är obligatorisk</string>
     <string name="unsupported_column_type">Redigering av kolumner av typen %1$s stöds ännu inte.</string>
-    <string name="unsaved_changes">Ej sparade ändringar</string>
-    <string name="unsaved_changes_details">Osparade ändringar har upptäckts. Vill du ignorera eller spara dem?</string>
-    <string name="simple_discard">Ignorera</string>
+    <string name="unsaved_changes">Osparade ändringar</string>
+    <string name="unsaved_changes_details">Det finns osparade ändringar. Vill du kasta eller spara dem?</string>
+    <string name="simple_discard">Kasta</string>
     <string name="search_hint">Klistra in länk eller skriv för att söka</string>
     <string name="usergroup_hint">Skriv för att söka</string>
 
