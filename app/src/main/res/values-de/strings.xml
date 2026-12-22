@@ -26,7 +26,7 @@
     <string name="simple_decimals">Dezimalstellen</string>
     <string name="simple_prefix">Präfix</string>
     <string name="simple_suffix">Suffix</string>
-    <string name="simple_label">Beschriftung</string>
+    <string name="simple_label">Label</string>
 
     <string name="add_table">Tabelle hinzufügen</string>
     <string name="add_row">Zeile hinzufügen</string>
