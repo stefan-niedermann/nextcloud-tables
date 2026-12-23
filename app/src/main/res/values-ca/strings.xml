@@ -1,4 +1,5 @@
 <resources>
+    <string name="app_name">Taules del Nextcloud</string>
     <string name="navigation_drawer_open">Obre el calaix de navegació</string>
     <string name="navigation_drawer_close">Tanca el calaix la navegació</string>
     <string name="action_settings">Paràmetres</string>
@@ -11,19 +12,28 @@
     <string name="simple_delete">Suprimir</string>
     <string name="simple_settings">Paràmetres</string>
     <string name="simple_about">Quant a</string>
+    <string name="simple_synchronization">Sincronització</string>
     <string name="simple_appearance">Aparença</string>
+    <string name="simple_emoji">Emoji</string>
     <string name="simple_mandatory">Obligatori</string>
     <string name="simple_description">Descripció</string>
     <string name="simple_type">Tipus</string>
+    <string name="simple_subtype">Subtipus</string>
     <string name="simple_default_value">Valor predeterminat</string>
     <string name="simple_max_length">Longitud màxima</string>
     <string name="simple_min_value">Mínim</string>
     <string name="simple_max_value">Màx</string>
     <string name="simple_decimals">Decimals</string>
+    <string name="simple_prefix">Prefix</string>
+    <string name="simple_suffix">Sufix</string>
     <string name="simple_label">Etiqueta</string>
 
     <string name="add_table">Afegeix taula</string>
+    <string name="add_row">Afegeix una fila</string>
+    <string name="duplicate_row">Duplica la fila</string>
     <string name="edit_row">Edició fila</string>
+    <string name="manage_columns">Gestiona les columnes</string>
+    <string name="edit_column">Edita la columna</string>
     <string name="delete_column">Suprimeix la columna</string>
     <string name="preferences">Preferències</string>
     <string name="import_account">Importa el compte</string>
@@ -34,11 +44,16 @@
     <string name="add_account">Afegeix un compte</string>
     <string name="edit_table">Edita la taula</string>
     <string name="edit_item">Edita %1$s</string>
+    <string name="share_table">Comparteix la taula</string>
+    <string name="not_implemented">Aquesta funcionalitat encara no s\'ha implementat</string>
     <string name="delete_table">Suprimeix la taula</string>
     <string name="hint_error_appeared">Ha succeït un error</string>
 
     <string name="delete_item">Elimina %1$s</string>
+    <string name="delete_item_message">Se suprimirà definitivament %1$s.</string>
     <string name="delete_row">Suprimeix la fila</string>
+    <string name="delete_row_message">Se suprimirà definitivament aquesta fila.</string>
+
     <string name="about">Quant a</string>
     <string name="about_version_title">Versió</string>
     <string name="about_version">Actualment, teniu la versió %1$s</string>
@@ -67,25 +82,33 @@
 
     <string name="error_dialog_title">Oh, no! I ara què? </string>
     <string name="error_dialog_tip_token_mismatch_retry">Proveu de forçar el tancament de l\'aplicació i reinicieu-la. Pot ser que hi hagi hagut una connexió incorrecta a l\'aplicació Nextcloud.</string>
+    <string name="error_dialog_tip_clear_storage_might_help">Si el problema persisteix, proveu d\'esborrar l\'emmagatzematge de totes dues aplicacions, Nextcloud i Taules del Nextcloud, per a resoldre\'l.</string>
     <string name="error_dialog_tip_database_upgrade_failed">Ha fallat l\'actualització de la base de dades. Informeu del problema i esborreu l\'emmagatzematge per utilitzar l\'aplicació normalment.</string>
     <string name="error_dialog_tip_clear_storage">Per a esborrar l\'emmagatzematge, obriu la informació de l\'aplicació i seleccioneu Emmagatzematge → Esborra l\'emmagatzematge.</string>
     <string name="error_dialog_tip_offline_no_internet">Sembla que heu intentat activar una sincronització sense connexió a Internet.</string>
     <string name="error_dialog_tip_offline_connection_refused">S\'ha denegat la connexió, comproveu si el vostre servidor és accessible a través del navegador web.</string>
     <string name="error_dialog_tip_offline_connection_timeout">La connexió ha excedit el temps, si us plau comproveu si esteu connectat a Internet. Això també pot passar quan el vostre servidor està ocupat.</string>
     <string name="error_dialog_tip_sync_only_on_wifi">Si heu habilitat el paràmetre de \"Sync només en Wi-Fi\", només podeu sincronitzar quan esteu connectat a una Wi-Fi.</string>
+    <string name="error_dialog_tip_files_force_stop">Sembla que hi ha algun problema amb l\'aplicació Nextcloud. Proveu de forçar l\'aturada de totes dues aplicacions, Nextcloud i Taules del Nextcloud.</string>
     <string name="error_dialog_tip_files_delete_storage">Si forçar-ne l\'aturada no ajuda, podeu provar d\'esborrar l\'emmagatzematge de totes dues aplicacions.</string>
     <string name="error_dialog_timeout_instance">No hi ha hagut cap resposta del servidor en el temps donat. Assegureu-vos que la vostra instància funcioni correctament.</string>
     <string name="error_dialog_timeout_toggle">Comproveu la vostra connexió a xarxa. De vegades, apagar i encendre les dades mòbils o el wifi pot ajudar.</string>
+    <string name="error_dialog_check_server">La resposta del servidor no ha estat correcta. Comproveu si podeu accedir a l\'aplicació Taules des de la interfície web.</string>
     <string name="error_dialog_check_server_logs">Hi ha un problema amb la vostra configuració del Nextcloud. Consulteu els fitxers de registre del servidor.</string>
     <string name="error_dialog_check_maintenance">Comproveu que la vostra instància del Nextcloud no estigui en mode de manteniment.</string>
     <string name="error_dialog_insufficient_storage">No queda espai d\'emmagatzematge lliure a la vostra instància del Nextcloud. Suprimiu alguns fitxers per a sincronitzar els canvis locals en el núvol.</string>
     <string name="error_dialog_we_need_info">Necessitem la informació tècnica següent per a poder ajudar-vos:</string>
+    <string name="error_dialog_redirect">El servidor ha respost amb un codi d\'estat HTTP 302, que vol dir que no hi teniu instal·lada l\'aplicació Taules o que hi ha alguna cosa mal configurada. Això pot ser degut a substitucions personalitzades en un fitxer .htaccess o a aplicacions del Nextcloud com ara OID Client.</string>
+    <string name="error_dialog_forbidden">No teniu prou permisos. Reviseu les taules que s\'han compartit amb vós i que han canviat recentment.</string>
+    <string name="error_dialog_version_not_parsable">No s\'ha pogut determinar la versió de l\'aplicació Taules del servidor. Assegureu-vos que està instal·lada i activada.</string>
     <string name="error_dialog_account_might_not_be_authorized">És possible que el compte de la vostra aplicació Nextcloud ja no estigui autoritzat.</string>
     <string name="error_dialog_user_not_found_in_database">L’usuari actual no coincideix amb l’usuari que tenim a la nostra base de dades. Si feu servir LDAP a la vostra instància de Nextcloud, és possible que l\'aplicació Nextcloud hagi emmagatzemat un ID d\'usuari antic.</string>
     <string name="error_dialog_capabilities_not_parsable">No podem recuperar les capacitats del vostre servidor. Si us plau, assegureu-vos que el servidor funciona bé i que altres aplicacions de client poden accedir al Nextcloud.</string>
     <string name="error_dialog_attachment_upload_failed">No s\'ha pogut carregar un fitxer adjunt. Proveu de compartir-ho d’una altra manera i informeu-nos d’aquest error.</string>
     <string name="error_dialog_certificate">Sembla que alguna cosa no funciona amb el certificat del servidor. Comproveu tots els comptes de l\'aplicació Nextcloud per obtenir més informació.</string>
+    <string name="error_dialog_tip_disable_battery_optimizations">Desactiveu totes les optimitzacions de la bateria per a les aplicacions Nextcloud i Taules.</string>
     <string name="error_dialog_unknown_error">La vostra instància de Nextcloud sembla no accessible. Comproveu la connexió a Internet i si podeu connecta r-vos a la vostra instància a través del navegador.</string>
+    <string name="error_dialog_min_version">L\'aplicació Taules per a l\'Android requereix que la versió de l\'aplicació Nextcloud per a l\'Android sigui com a mínim la 3.18.</string>
     <string name="error_action_open_app_info">Obre la informació de l\'aplicació</string>
     <string name="error_action_open_nextcloud_app">Obrir l\'aplicació Nextcloud</string>
     <string name="error_action_open_network">Paràmetres de la xarxa</string>
@@ -96,23 +119,65 @@
     <string name="error_action_update_files_app">Actualitzar</string>
     <string name="error_action_open_battery_settings">Paràmetres de la bateria</string>
 
-    <string name="order_weight">Pes de la comanda</string>
+    <string name="welcome_text">Us donem la benvinguda a Taules del Nextcloud</string>
+    <string name="importing_account">S\'està important el compte %1$s</string>
+    <string name="account_already_imported">El compte ja s\'ha importat</string>
+    <string name="import_state_import_account">S\'està important el compte</string>
+    <string name="import_state_import_tables">S\'estan important les taules. Això pot tardar uns quants minuts.</string>
+    <string name="not_yet_synchronized">Encara no s\'ha sincronitzat</string>
+
+    <string name="validation_number_not_parsable">Sembla que el valor no és un número</string>
+    <string name="validation_number_range">El valor ha d\'estar entre %1$s i %2$s</string>
+    <string name="validation_number_min">El valor ha de ser com a mínim %1$s</string>
+    <string name="validation_number_max">El valor ha de ser com a màxim %1$s</string>
+    <string name="validation_mandatory">Aquest camp és obligatori</string>
+    <string name="validation_time_missing">Cal indicar l\'hora en un camp de data i hora.</string>
+
+    <string name="missing_permission_read">Falta el permís de lectura</string>
+    <string name="missing_permission_create">Falta el permís de creació</string>
+    <string name="missing_permission_update">Falta el permís d\'actualització</string>
+    <string name="missing_permission_delete">Falta el permís de supressió</string>
+    <string name="missing_permission_manage">Falta el permís de gestió</string>
+
+    <string name="order_weight">Pes en l\'ordre</string>
     <string name="add_column">Afegeix una columna</string>
     <string name="navigation_favorites">Preferits</string>
     <string name="navigation_tables">Taules</string>
     <string name="navigation_applications">Aplicacions</string>
     <string name="navigation_archived">Arxivat</string>
+    <string name="could_not_display_column_editor">No s\'ha pogut mostrar %1$s.</string>
+    <string name="choose_table_from_the_sidebar">Trieu una taula de la barra lateral</string>
     <string name="last_background_sync">Última sincronització en segon pla:</string>
     <string name="simple_disabled">inhabilitat</string>
+    <string name="manage_columns_subtitle">Arrossegueu i deixeu anar per a canviar l\'ordre</string>
     <string name="text_allowed_pattern">Patró permès</string>
+    <string name="use_now_as_default">Utilitza l\'hora actual per defecte</string>
+    <string name="use_today_as_default">Utilitza la data d\'avui per defecte</string>
     <string name="add_option">Afegeix una opció</string>
     <string name="delete_option">Suprimir opció</string>
+    <string name="experimental_feature_column_reordering">El canvi d\'ordre de les columnes és una funcionalitat experimental que també pot tenir efectes secundaris no desitjats en altres configuracions de les columnes d\'aquesta taula.</string>
+    <string name="experimental_feature_column_manage">L\'edició de columnes és una funcionalitat experimental que pot tenir efectes secundaris no desitjats i provocar la pèrdua de dades.</string>
+    <string name="column_type_is_required">Cal indicar el tipus de columna</string>
+    <string name="unsupported_column_type">Encara no es poden editar les columnes del tipus %1$s.</string>
     <string name="unsaved_changes">Hi ha canvis sense desar</string>
+    <string name="unsaved_changes_details">S\'han detectat canvis sense desar. Voleu descartar-los o desar-los?</string>
     <string name="simple_discard">Descarta\'l</string>
+    <string name="search_hint">Enganxeu un enllaç o escriviu per a cercar</string>
+    <string name="usergroup_hint">Escriviu per a cercar </string>
+
+    <!-- TRANSLATORS Format a link with a title to be displayed readonly, for example: "Nextcloud (https://example.com)" -->
+    <string name="format_text_link">%1$s (%2$s)</string>
     <string name="simple_loading">S\'està carregant…</string>
+    <string name="allowed_types">Tipus permesos</string>
     <string name="simple_url">URL</string>
+    <string name="clear_default">Esborra el valor per defecte</string>
+    <string name="usergroup_users">Usuaris</string>
     <string name="usergroup_groups">Grups</string>
     <string name="usergroup_teams">Equips</string>
+    <string name="select_multiple_items">Selecciona diversos elements</string>
+    <string name="show_user_status">Mostra l\'estat de l\'usuari</string>
     <string name="remove_table_from_favorites">Suprimeix dels preferits</string>
     <string name="add_table_to_favorites">Afegeix a preferits</string>
-    </resources>
+    <string name="unarchive_table">Desarxiva la taula</string>
+    <string name="archive_table">Arxiva la taula</string>
+</resources>
