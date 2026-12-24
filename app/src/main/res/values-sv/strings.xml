@@ -50,9 +50,9 @@
     <string name="hint_error_appeared">Ett fel uppstod</string>
 
     <string name="delete_item">Ta bort %1$s</string>
-    <string name="delete_item_message">Det här tar permanent bort %1$s.</string>
+    <string name="delete_item_message">Det här tar bort %1$s permanent.</string>
     <string name="delete_row">Ta bort rad</string>
-    <string name="delete_row_message">Det här tar permanent bort raden.</string>
+    <string name="delete_row_message">Det här tar bort raden permanent.</string>
 
     <string name="about">Om</string>
     <string name="about_version_title">Version</string>
@@ -160,8 +160,8 @@
     <string name="column_type_is_required">Kolumntyp är obligatorisk</string>
     <string name="unsupported_column_type">Redigering av kolumner av typen %1$s stöds ännu inte.</string>
     <string name="unsaved_changes">Osparade ändringar</string>
-    <string name="unsaved_changes_details">Det finns osparade ändringar. Vill du kasta eller spara dem?</string>
-    <string name="simple_discard">Kasta</string>
+    <string name="unsaved_changes_details">Det finns osparade ändringar. Vill du förkasta eller spara dem?</string>
+    <string name="simple_discard">Förkasta</string>
     <string name="search_hint">Klistra in länk eller skriv för att söka</string>
     <string name="usergroup_hint">Skriv för att söka</string>
 

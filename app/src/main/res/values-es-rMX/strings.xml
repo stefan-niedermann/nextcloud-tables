@@ -3,6 +3,7 @@
     <string name="navigation_drawer_close">Cerrar la barra de navegación</string>
     <string name="action_settings">Ajustes</string>
 
+    <string name="simple_title">Título</string>
     <string name="simple_exception">Excepción</string>
     <string name="simple_save">Guardar</string>
     <string name="simple_close">Cerrar</string>
@@ -85,6 +86,7 @@
 
     <string name="add_column">Agregar columna</string>
     <string name="navigation_favorites">Favoritos</string>
+    <string name="navigation_archived">Archivado</string>
     <string name="last_background_sync">Última sincronización en segundo plano:</string>
     <string name="simple_disabled">deshabilitado</string>
     <string name="add_option">Añade una opción</string>

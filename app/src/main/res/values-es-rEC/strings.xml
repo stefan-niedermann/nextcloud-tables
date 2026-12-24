@@ -154,7 +154,9 @@
     <string name="simple_discard">Descartar</string>
     <string name="simple_loading">Cargando</string>
     <string name="allowed_types">Tipos permitidos</string>
+    <string name="simple_url">URL</string>
     <string name="usergroup_users">Usuarios</string>
     <string name="usergroup_groups">Grupos</string>
+    <string name="remove_table_from_favorites">Quitar de favoritos</string>
     <string name="add_table_to_favorites">Agregar a favoritos</string>
     </resources>
