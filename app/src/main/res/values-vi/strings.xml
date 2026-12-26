@@ -88,6 +88,7 @@
 
     <string name="navigation_favorites">Ưa thích</string>
     <string name="navigation_tables">Bảng</string>
+    <string name="navigation_archived">Đã lưu trữ</string>
     <string name="last_background_sync">Đồng bộ trong nền lần cuối:</string>
     <string name="simple_disabled">đã tắt</string>
     <string name="unsaved_changes">Thay đổi chưa được lưu</string>
@@ -96,4 +97,6 @@
     <string name="simple_url">URL</string>
     <string name="usergroup_users">Người dùng</string>
     <string name="usergroup_groups">Nhóm</string>
+    <string name="remove_table_from_favorites">Xóa khỏi mục ưa thích</string>
+    <string name="add_table_to_favorites">Thêm vào mục ưa thích</string>
     </resources>

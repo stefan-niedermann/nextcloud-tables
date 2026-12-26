@@ -112,4 +112,5 @@
     <string name="usergroup_users">사용자</string>
     <string name="usergroup_groups">그룹</string>
     <string name="remove_table_from_favorites">즐겨찾기에서 삭제</string>
+    <string name="add_table_to_favorites">즐겨찾기에 추가</string>
     </resources>
