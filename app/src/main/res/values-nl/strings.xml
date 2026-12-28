@@ -90,7 +90,7 @@
     <string name="error_dialog_tip_offline_connection_timeout">Time-out bij verbinding, controleer of je verbonden bent met internet. Dit kan ook gebeuren als je server bezet is.</string>
     <string name="error_dialog_tip_sync_only_on_wifi">Als je de instelling \"Alleen synchroniseren via wifi\" hebt ingeschakeld, kun je alleen synchroniseren als je met wifi bent verbonden.</string>
     <string name="error_dialog_tip_files_force_stop">Er lijkt iets mis te zijn met de Nextcloud-app. Probeer zowel de Nextcloud-app als de app Nextcloud Tabellen geforceerd te stoppen.</string>
-    <string name="error_dialog_tip_files_delete_storage">Als geforceerd afsluiten niet helpt, probeer dan van beide apps de gegevensopslag te wissen.</string>
+    <string name="error_dialog_tip_files_delete_storage">Als gedwongen stoppen niet helpt, kun je proberen de opslag van beide apps te wissen.</string>
     <string name="error_dialog_timeout_instance">Er is binnen de gestelde tijd geen reactie ontvangen van je server. Controleer of je Nextcloud-instantie goed werkt.</string>
     <string name="error_dialog_timeout_toggle">Controleer je netwerkverbinding. Het kan ook helpen de mobiele data of wifi uit en weer aan te zetten.</string>
     <string name="error_dialog_check_server">De reactie van de server was niet correct. Controleer of je toegang hebt tot de app Tabellen via de webinterface.</string>
