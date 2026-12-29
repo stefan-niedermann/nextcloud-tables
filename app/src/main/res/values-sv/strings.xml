@@ -65,14 +65,14 @@
     <string name="about_source_title">Källkod</string>
     <string name="about_source">Detta projekt finns på GitHub: %1$s</string>
     <string name="about_issues_title">Problem</string>
-    <string name="about_issues">Du kan rapportera fel, förbättringsförslag och funktionsönskningar på problemhanteraren på GitHub: %1$s</string>
+    <string name="about_issues">Du kan rapportera fel, föreslå förbättringar och önska nya funktioner i GitHubs ärendehanterare: %1$s</string>
     <string name="about_translate_title">Översätt</string>
     <string name="about_translate">Gå med i Nextcloud-gruppen på Transifex och hjälp oss översätta denna app: %1$s</string>
     <string name="about_app_license_title">Appens licens</string>
     <string name="about_app_license">Denna app är licensierad under GNU GENERAL PUBLIC LICENSE v3+.</string>
     <string name="about_app_license_button">Visa licens</string>
     <string name="about_icons_disclaimer_title">Ikoner</string>
-    <string name="about_icons_disclaimer_app_icon">För originalikonen, se %1$s.</string>
+    <string name="about_icons_disclaimer_app_icon">Se %1$s för originalikonen.</string>
     <string name="about_icons_disclaimer_mdi_icons">Alla övriga ikoner som används i appen är %1$s och är skapade av Google Inc. och licensierade under Apache 2.0-licensen.</string>
     <string name="about_icons_disclaimer_mdi">Ikoner i Material Design</string>
     <string name="about_credits_tab_title">Tack</string>
@@ -81,12 +81,12 @@
     <string name="about_server_app_version_text">Serverns appversion:</string>
 
     <string name="error_dialog_title">Å nej - Vad händer nu?🙁</string>
-    <string name="error_dialog_tip_token_mismatch_retry">Försök att tvångsavsluta appen och starta om den. En felaktig anslutning till Nextcloud-appen kan ha förekommit.</string>
+    <string name="error_dialog_tip_token_mismatch_retry">Tvångsavsluta appen och starta om den. Anslutningen till Nextcloud-appen kan ha misslyckats.</string>
     <string name="error_dialog_tip_clear_storage_might_help">Om problemet kvarstår, försök att rensa lagringen för båda apparna: Nextcloud och Nextcloud Tables.</string>
     <string name="error_dialog_tip_database_upgrade_failed">Databasuppgraderingen misslyckades. Rapportera problemet och rensa appdata för att kunna använda appen igen.</string>
     <string name="error_dialog_tip_clear_storage">Öppna appinformationen och välj Lagring → Rensa lagring för att rensa appdata.</string>
     <string name="error_dialog_tip_offline_no_internet">Det ser ut som om du försökte starta en synkronisering utan en internetanslutning.</string>
-    <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades, kontrollera att din server är nåbar i en webbläsare.</string>
+    <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades. Kontrollera att du kan nå servern i en webbläsare.</string>
     <string name="error_dialog_tip_offline_connection_timeout">Anslutningen tog för lång tid, kontrollera om du är ansluten till internet. Detta kan också hända när din server är upptagen.</string>
     <string name="error_dialog_tip_sync_only_on_wifi">Om du har aktiverat \"Synkronisera enbart med Wi-Fi\" kan du bara synkronisera när du är ansluten till Wi-Fi.</string>
     <string name="error_dialog_tip_files_force_stop">Något verkar vara fel med din Nextcloud-app. Försök att tvångsavsluta både Nextcloud- och Nextcloud Tables-apparna.</string>
@@ -97,11 +97,11 @@
     <string name="error_dialog_check_server_logs">Det finns problem med din Nextcloud-installation. Ta gärna en titt i serverns loggfiler. </string>
     <string name="error_dialog_check_maintenance">Kontrollera att underhållsläget inte är aktivt på din Nextcloud-installation.</string>
     <string name="error_dialog_insufficient_storage">Det finns inget ledigt lagringsutrymme kvar på Nextcloud-instansen. Ta bort några filer så att dina lokala ändringar kan synkroniseras med servern.</string>
-    <string name="error_dialog_we_need_info">Vi behöver följande teknisk information för att kunna hjälpa dig:</string>
+    <string name="error_dialog_we_need_info">Vi behöver följande tekniska uppgifter för att kunna hjälpa dig:</string>
     <string name="error_dialog_redirect">Din server svarade med en HTTP 302-statuskod, vilket antyder att du antingen inte har installerat Tables-appen på din server eller att något är felkonfigurerat. Detta kan orsakas av anpassade överskrivningar i en .htaccess-fil eller av Nextcloud-appar som OID Client.</string>
     <string name="error_dialog_forbidden">Du har otillräckliga behörigheter. Kontrollera tabeller som har delats med dig och som nyligen har ändrats.</string>
     <string name="error_dialog_version_not_parsable">Vi kunde inte fastställa versionen av Tables-appen på servern. Kontrollera att den är installerad och aktiverad.</string>
-    <string name="error_dialog_account_might_not_be_authorized">Ditt Nextcloud-konto är eventuellt inte längre auktoriserat. </string>
+    <string name="error_dialog_account_might_not_be_authorized">Kontot för din Nextcloud-app kanske inte längre är auktoriserat.</string>
     <string name="error_dialog_user_not_found_in_database">Den nuvarande användaren matchar inte användaren vi har i vår databas. Om ni använder LDAP i er Nextcloud-instans kan din Nextcloud-app ha lagrat ett gammalt användar-ID.</string>
     <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta information om serverns funktioner. Kontrollera att servern fungerar som den ska och att andra klientappar kan ansluta till Nextcloud.</string>
     <string name="error_dialog_attachment_upload_failed">En bifogad fil kunde inte laddas upp. Försök dela den på ett annat sätt och berätta för oss om det här felet.</string>
@@ -119,7 +119,7 @@
     <string name="error_action_update_files_app">Uppdatera</string>
     <string name="error_action_open_battery_settings">Batteriinställningar</string>
 
-    <string name="welcome_text">Välkommen till Nextcloud Tabeller</string>
+    <string name="welcome_text">Välkommen till Nextcloud Tables</string>
     <string name="importing_account">Importerar konto %1$s</string>
     <string name="account_already_imported">Kontot är redan importerat</string>
     <string name="import_state_import_account">Importera konto</string>
