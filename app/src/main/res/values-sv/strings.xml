@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Nextcloud Tabeller</string>
+    <string name="app_name">Nextcloud Tables</string>
     <string name="navigation_drawer_open">Öppna navigeringspanelen</string>
     <string name="navigation_drawer_close">Stäng navigeringspanelen</string>
     <string name="action_settings">Inställningar</string>
@@ -65,11 +65,11 @@
     <string name="about_source_title">Källkod</string>
     <string name="about_source">Detta projekt finns på GitHub: %1$s</string>
     <string name="about_issues_title">Problem</string>
-    <string name="about_issues">Du kan rapportera fel, föreslå förbättringar och önska nya funktioner i GitHubs ärendehanterare: %1$s</string>
+    <string name="about_issues">Du kan rapportera fel och föreslå förbättringar och nya funktioner i GitHubs ärendehanterare: %1$s</string>
     <string name="about_translate_title">Översätt</string>
-    <string name="about_translate">Gå med i Nextcloud-gruppen på Transifex och hjälp oss översätta denna app: %1$s</string>
+    <string name="about_translate">Gå med i Nextcloud-teamet på Transifex och hjälp oss att översätta den här appen: %1$s</string>
     <string name="about_app_license_title">Appens licens</string>
-    <string name="about_app_license">Denna app är licensierad under GNU GENERAL PUBLIC LICENSE v3+.</string>
+    <string name="about_app_license">Den här appen är licensierad under GNU General Public License, version 3 eller senare.</string>
     <string name="about_app_license_button">Visa licens</string>
     <string name="about_icons_disclaimer_title">Ikoner</string>
     <string name="about_icons_disclaimer_app_icon">Se %1$s för originalikonen.</string>
@@ -80,13 +80,13 @@
     <string name="about_license_tab_title">Licens</string>
     <string name="about_server_app_version_text">Serverns appversion:</string>
 
-    <string name="error_dialog_title">Å nej - Vad händer nu?🙁</string>
+    <string name="error_dialog_title">Å nej – vad händer nu? 🙁</string>
     <string name="error_dialog_tip_token_mismatch_retry">Tvångsavsluta appen och starta om den. Anslutningen till Nextcloud-appen kan ha misslyckats.</string>
     <string name="error_dialog_tip_clear_storage_might_help">Om problemet kvarstår, försök att rensa lagringen för båda apparna: Nextcloud och Nextcloud Tables.</string>
     <string name="error_dialog_tip_database_upgrade_failed">Databasuppgraderingen misslyckades. Rapportera problemet och rensa appdata för att kunna använda appen igen.</string>
     <string name="error_dialog_tip_clear_storage">Öppna appinformationen och välj Lagring → Rensa lagring för att rensa appdata.</string>
     <string name="error_dialog_tip_offline_no_internet">Det ser ut som om du försökte starta en synkronisering utan en internetanslutning.</string>
-    <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades. Kontrollera att du kan nå servern i en webbläsare.</string>
+    <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades. Kontrollera om du kan nå servern i en webbläsare.</string>
     <string name="error_dialog_tip_offline_connection_timeout">Anslutningen tog för lång tid, kontrollera om du är ansluten till internet. Detta kan också hända när din server är upptagen.</string>
     <string name="error_dialog_tip_sync_only_on_wifi">Om du har aktiverat \"Synkronisera enbart med Wi-Fi\" kan du bara synkronisera när du är ansluten till Wi-Fi.</string>
     <string name="error_dialog_tip_files_force_stop">Något verkar vara fel med din Nextcloud-app. Försök att tvångsavsluta både Nextcloud- och Nextcloud Tables-apparna.</string>
@@ -94,7 +94,7 @@
     <string name="error_dialog_timeout_instance">Din server svarade inte inom den angivna tiden. Kontrollera att den fungerar normalt.</string>
     <string name="error_dialog_timeout_toggle">Kontrollera din nätverksanslutning. Ibland kan det hjälpa att slå av och på mobildata eller Wi-Fi.</string>
     <string name="error_dialog_check_server">Svaret från din server var inte korrekt. Kontrollera om du kan komma åt Tables-appen via webbgränssnittet.</string>
-    <string name="error_dialog_check_server_logs">Det finns problem med din Nextcloud-installation. Ta gärna en titt i serverns loggfiler. </string>
+    <string name="error_dialog_check_server_logs">Det är något fel på Nextcloud-konfigurationen. Kontrollera serverns loggfiler.</string>
     <string name="error_dialog_check_maintenance">Kontrollera att underhållsläget inte är aktivt på din Nextcloud-installation.</string>
     <string name="error_dialog_insufficient_storage">Det finns inget ledigt lagringsutrymme kvar på Nextcloud-instansen. Ta bort några filer så att dina lokala ändringar kan synkroniseras med servern.</string>
     <string name="error_dialog_we_need_info">Vi behöver följande tekniska uppgifter för att kunna hjälpa dig:</string>
@@ -102,9 +102,9 @@
     <string name="error_dialog_forbidden">Du har otillräckliga behörigheter. Kontrollera tabeller som har delats med dig och som nyligen har ändrats.</string>
     <string name="error_dialog_version_not_parsable">Vi kunde inte fastställa versionen av Tables-appen på servern. Kontrollera att den är installerad och aktiverad.</string>
     <string name="error_dialog_account_might_not_be_authorized">Kontot för din Nextcloud-app kanske inte längre är auktoriserat.</string>
-    <string name="error_dialog_user_not_found_in_database">Den nuvarande användaren matchar inte användaren vi har i vår databas. Om ni använder LDAP i er Nextcloud-instans kan din Nextcloud-app ha lagrat ett gammalt användar-ID.</string>
+    <string name="error_dialog_user_not_found_in_database">Den aktuella användaren stämmer inte med användaren i databasen. Om du använder LDAP i din Nextcloud-instans kan Nextcloud-appen ha sparat ett gammalt användar-ID.</string>
     <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta information om serverns funktioner. Kontrollera att servern fungerar som den ska och att andra klientappar kan ansluta till Nextcloud.</string>
-    <string name="error_dialog_attachment_upload_failed">En bifogad fil kunde inte laddas upp. Försök dela den på ett annat sätt och berätta för oss om det här felet.</string>
+    <string name="error_dialog_attachment_upload_failed">Det gick inte att ladda upp en bilaga. Försök dela den på ett annat sätt och rapportera felet till oss.</string>
     <string name="error_dialog_certificate">Något är fel med certifikatet på servern. Kontrollera alla konton i Nextcloud-appen för mer information.</string>
     <string name="error_dialog_tip_disable_battery_optimizations">Inaktivera alla batterioptimeringar för Nextcloud och Tables-appen.</string>
     <string name="error_dialog_unknown_error">Det går inte att nå din Nextcloud-instans. Kontrollera din internetanslutning och om du kan nå din instans via en webbläsare.</string>
@@ -122,7 +122,7 @@
     <string name="welcome_text">Välkommen till Nextcloud Tables</string>
     <string name="importing_account">Importerar konto %1$s</string>
     <string name="account_already_imported">Kontot är redan importerat</string>
-    <string name="import_state_import_account">Importera konto</string>
+    <string name="import_state_import_account">Importerar konto</string>
     <string name="import_state_import_tables">Importerar tabeller. Detta kan ta flera minuter.</string>
     <string name="not_yet_synchronized">Inte synkroniserad ännu</string>
 
@@ -147,7 +147,7 @@
     <string name="navigation_archived">Arkiverad</string>
     <string name="could_not_display_column_editor">%1$s kunde inte visas.</string>
     <string name="choose_table_from_the_sidebar">Välj tabell från sidopanelen</string>
-    <string name="last_background_sync">Senaste bakgrundssynk:</string>
+    <string name="last_background_sync">Senaste bakgrundssynkroniseringen:</string>
     <string name="simple_disabled">inaktiverad</string>
     <string name="manage_columns_subtitle">Dra och släpp för att ändra ordning</string>
     <string name="text_allowed_pattern">Tillåtet mönster</string>
@@ -167,7 +167,7 @@
 
     <!-- TRANSLATORS Format a link with a title to be displayed readonly, for example: "Nextcloud (https://example.com)" -->
     <string name="format_text_link">%1$s (%2$s)</string>
-    <string name="simple_loading">Laddar...</string>
+    <string name="simple_loading">Laddar…</string>
     <string name="allowed_types">Tillåtna typer</string>
     <string name="simple_url">Webbadress</string>
     <string name="clear_default">Rensa standardvärde</string>
