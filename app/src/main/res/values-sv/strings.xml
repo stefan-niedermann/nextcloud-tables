@@ -75,7 +75,7 @@
     <string name="about_icons_disclaimer_app_icon">Se %1$s för originalikonen.</string>
     <string name="about_icons_disclaimer_mdi_icons">Alla övriga ikoner som används i appen är %1$s och är skapade av Google Inc. och licensierade under Apache 2.0-licensen.</string>
     <string name="about_icons_disclaimer_mdi">Ikoner i Material Design</string>
-    <string name="about_credits_tab_title">Tack</string>
+    <string name="about_credits_tab_title">Medverkande</string>
     <string name="about_contribution_tab_title">Bidrag</string>
     <string name="about_license_tab_title">Licens</string>
     <string name="about_server_app_version_text">Serverns appversion:</string>
@@ -88,7 +88,7 @@
     <string name="error_dialog_tip_offline_no_internet">Det ser ut som om du försökte starta en synkronisering utan en internetanslutning.</string>
     <string name="error_dialog_tip_offline_connection_refused">Anslutningen nekades. Kontrollera om du kan nå servern i en webbläsare.</string>
     <string name="error_dialog_tip_offline_connection_timeout">Anslutningen tog för lång tid, kontrollera om du är ansluten till internet. Detta kan också hända när din server är upptagen.</string>
-    <string name="error_dialog_tip_sync_only_on_wifi">Om du har aktiverat \"Synkronisera enbart med Wi-Fi\" kan du bara synkronisera när du är ansluten till Wi-Fi.</string>
+    <string name="error_dialog_tip_sync_only_on_wifi">Om du har aktiverat ”Synkronisera enbart med Wi-Fi” kan du bara synkronisera när du är ansluten till ett Wi-Fi-nätverk.</string>
     <string name="error_dialog_tip_files_force_stop">Något verkar vara fel med din Nextcloud-app. Försök att tvångsavsluta både Nextcloud- och Nextcloud Tables-apparna.</string>
     <string name="error_dialog_tip_files_delete_storage">Om det inte hjälper att tvångsavsluta apparna kan du försöka rensa lagringen för båda.</string>
     <string name="error_dialog_timeout_instance">Din server svarade inte inom den angivna tiden. Kontrollera att den fungerar normalt.</string>
