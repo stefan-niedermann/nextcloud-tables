@@ -163,7 +163,7 @@
     <string name="unsaved_changes_details">Nicht gespeicherte Änderungen erkannt. Sollen diese verworfen oder gespeichert werden?</string>
     <string name="simple_discard">Verwerfen</string>
     <string name="search_hint">Link einfügen oder eingeben, um zu suchen</string>
-    <string name="usergroup_hint">Zum Suchen etwas eingeben…</string>
+    <string name="usergroup_hint">Zum Suchen etwas eingeben</string>
 
     <!-- TRANSLATORS Format a link with a title to be displayed readonly, for example: "Nextcloud (https://example.com)" -->
     <string name="format_text_link">%1$s (%2$s)</string>

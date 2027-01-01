@@ -101,7 +101,7 @@
     <string name="error_dialog_redirect">Din server svarade med en HTTP 302-statuskod, vilket antyder att du antingen inte har installerat Tables-appen på din server eller att något är felkonfigurerat. Detta kan orsakas av anpassade överskrivningar i en .htaccess-fil eller av Nextcloud-appar som OID Client.</string>
     <string name="error_dialog_forbidden">Du har otillräckliga behörigheter. Kontrollera tabeller som har delats med dig och som nyligen har ändrats.</string>
     <string name="error_dialog_version_not_parsable">Vi kunde inte fastställa versionen av Tables-appen på servern. Kontrollera att den är installerad och aktiverad.</string>
-    <string name="error_dialog_account_might_not_be_authorized">Kontot för din Nextcloud-app kanske inte längre är auktoriserat.</string>
+    <string name="error_dialog_account_might_not_be_authorized">Kontot i din Nextcloud-app kanske inte längre är godkänt för åtkomst.</string>
     <string name="error_dialog_user_not_found_in_database">Den aktuella användaren stämmer inte med användaren i databasen. Om du använder LDAP i din Nextcloud-instans kan Nextcloud-appen ha sparat ett gammalt användar-ID.</string>
     <string name="error_dialog_capabilities_not_parsable">Det gick inte att hämta information om serverns funktioner. Kontrollera att servern fungerar som den ska och att andra klientappar kan ansluta till Nextcloud.</string>
     <string name="error_dialog_attachment_upload_failed">Det gick inte att ladda upp en bilaga. Försök dela den på ett annat sätt och rapportera felet till oss.</string>
